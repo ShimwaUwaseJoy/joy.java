@@ -1,7 +1,7 @@
 class calculator {
     int b;
-    public int add(int z,int y);{
-    int r=z+y;    
+    public int add(int n2,int n1);{
+    int r=n2+n1;   
     return r ;
 }
 }
